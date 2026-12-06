@@ -14,7 +14,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed"
 )
 
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "https://mental-health-score-prediction-h2n3.onrender.com/predict"
 
 
 # 2. Session State Initialization
